@@ -1,5 +1,5 @@
 ### 概要
-* 機械学習のプロジェクトです
+* 機械学習の C# プロジェクトです
 * 現在実装済みの学習方法は以下の通り
  * Deep Brief Network
  * Incremental PCA
