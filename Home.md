@@ -4,6 +4,8 @@
  * Deep Brief Network
  * Incremental PCA
   * C++版 https://github.com/hidetobara/IPCA を C# 版へ移植
+ * 2, 3層のIPCAとDBN
+  * それぞれPCNN2, PCNN3
 
 ### 使用するライブラリ
 * Accord.Neuro
